@@ -1,0 +1,28 @@
+{
+    "name": "haridas/menu",
+    "description": "dynamic menu provider",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Haridas\\Menu\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Haridas\\Menu\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Haridas\\Menu\\MenuServiceProvider"
+            ],
+            "aliases": {
+                "Menu": "Haridas\\Menu\\Facades\\Menu"
+            }
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {}
+}
