@@ -1,7 +1,6 @@
 <?php
 
-namespace Haridas\Menu\Console;
-
+namespace Haridas\Menu\Console\Commands;
 use Illuminate\Console\Command;
 
 class InstallMenuCommand extends Command
@@ -16,12 +15,11 @@ class InstallMenuCommand extends Command
         $this->call('vendor:publish', [
             '--tag' => 'menu-config',
         ]);
+
         $this->info('2/1:✔ menu configuration file created.');
         $this->call('vendor:publish', [
             '--tag' => 'menu-migrations',
         ]);
         $this->info('✔ 2/2: Menu tables created successfully.');
-        // Run migration
-        // $this->call('migrate');
     }
 }

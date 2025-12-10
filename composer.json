@@ -1,28 +1,21 @@
 {
     "name": "haridas/menu",
-    "description": "dynamic menu provider",
+    "description": "This package provides a fully dynamic, database-driven menu system that automatically builds a recursive multi-level menu structure based on the permissions or assigned modules of each user.",
     "type": "library",
     "license": "MIT",
     "autoload": {
         "psr-4": {
             "Haridas\\Menu\\": "src/"
-        }
+        },
+        "files": [
+            "src/helpers.php"
+        ]
     },
-    "autoload-dev": {
-        "psr-4": {
-            "Haridas\\Menu\\Tests\\": "tests/"
+    "authors": [
+        {
+            "name": "Haridas"
         }
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "Haridas\\Menu\\MenuServiceProvider"
-            ],
-            "aliases": {
-                "Menu": "Haridas\\Menu\\Facades\\Menu"
-            }
-        }
-    },
+    ],
     "minimum-stability": "stable",
     "require": {}
 }
